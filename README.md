@@ -32,11 +32,11 @@ I write articles in Bangla on my own blog about programming, [faltuCoder](https:
 
 ## 💻 Latest Blog Post on FaltuCoder
 <!-- BLOG-POST-LIST:START -->
+- [ESP32-C3 SuperMini ANTENNA MODIFICATION - Get More Wifi Range](https://faltucoder.blogspot.com/2026/12/esp32-c3-supermini-antenna-modification.html)
 - [Turn Any Mini OLED Display into a Real-Time Screen &amp; Lyric Visualizer &lpar;No Coding Required!&rpar;](https://faltucoder.blogspot.com/2026/11/turn-any-mini-oled-display-into-real.html)
 - [Auto-minimize your PC screen the second someone walks in?](https://faltucoder.blogspot.com/2026/08/auto-minimize-your-pc-screen-second.html)
 - [DIY RGB Video Light that you can control with Bluetooth?](https://faltucoder.blogspot.com/2026/08/diy-rgb-video-light-that-you-can.html)
 - [DHCP Host from your Windows PC Ethernet Port? Offer IP Address to Devices without a Router.](https://faltucoder.blogspot.com/2026/03/dhcp-host-from-your-windows-pc-ethernet.html)
-- [Running a Machine Learning Model in ESP32 using micromlgen - TinyML](https://faltucoder.blogspot.com/2025/08/running-machine-learning-model-in-esp32.html)
 <!-- BLOG-POST-LIST:END -->
 
 ## Support me if you felt generous 😁
